@@ -3,7 +3,7 @@
 **Autora:** Yareliz Catalán (GitHub: [YarelizCV](https://github.com/YarelizCV))  
 
 **Curso:** COMP2850 MOBILE COMPUTING SECCION 67609 
- 
+
 **Propósito:** aplicación móvil local para registrar ingresos y gastos, consultar movimientos, definir un presupuesto mensual y ver reportes por categoría. Los datos se guardan en el dispositivo con Hive.
 
 ## Funciones y reglas de negocio
@@ -101,5 +101,5 @@ Ayuda de IA: usé Claude para generar el código de la app a partir de las instr
 
 ## Entrega
 
-- Video: _(enlace)_
+- Video: https://youtu.be/v1S3sa7EVUs
 - Etiqueta: `v1.0.0`
